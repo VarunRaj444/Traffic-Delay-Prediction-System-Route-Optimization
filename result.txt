@@ -1,0 +1,239 @@
+(.venv) PS C:\Users\Atharva\IdeaProjects\route-backend> Invoke-RestMethod -Uri "http://127.0.0.1:5000/fastest_route" -Method POST -ContentType "application/json" -Body '{
+>> "start_lat": 13.0359,
+>> "start_lon": 77.5890,
+>> "end_lat": 13.0605,
+>> "end_lon": 77.6416,
+>> "sort_by": "fastest",
+>> "detail_level": "auto"
+>> }' | ConvertTo-Json -Depth 6
+{
+    "detail_level":  "auto",
+    "realtime_routing":  true,
+    "requested_sort":  "fastest",
+    "routes":  [
+                   {
+                       "amenities":  {
+                                         "hotels":  13,
+                                         "petrol_pumps":  3
+                                     },
+                       "distance_km":  9.84,
+                       "duration_minutes":  26.2,
+                       "end_weather":  {
+                                           "description":  "Overcast clouds ☁️",
+                                           "humidity":  58,
+                                           "temperature":  28.19
+                                       },
+                       "eta":  "2025-10-13T11:43:35",
+                       "maps_url":  "https://www.google.com/maps/dir/13.035900,77.589000/13.043720,77.606800/13.045740,77.627580/13.062830,77.633500/13.060500,77.641600/data=!4m2!4m1!3e0",
+                       "name":  "Route 1",
+                       "routeType":  "fastest",
+                       "start_weather":  {
+                                             "description":  "Broken clouds ☁️",
+                                             "humidity":  58,
+                                             "temperature":  28.16
+                                         },
+                       "trafficIncluded":  true,
+                       "traffic_breakdown":  [
+                                                 {
+                                                     "delay_minutes":  0.6,
+                                                     "label":  "Near K Narayanapura Main Road",
+                                                     "segment_distance_km":  0.7,
+                                                     "severity":  "high"
+                                                 }
+                                             ],
+                       "traffic_delay_minutes":  1.7,
+                       "traffic_note":  null,
+                       "via_points":  [
+                                          "Outer Ring Road",
+                                          "Thanisandra Main Road",
+                                          "Bharathi Nagar 2nd Cross Road"
+                                      ],
+                       "via_summary":  "via Outer Ring Road, Thanisandra Main Road, Bharathi Nagar 2nd Cross Road"
+                   },
+                   {
+                       "amenities":  {
+                                         "hotels":  11,
+                                         "petrol_pumps":  6
+                                     },
+                       "distance_km":  10.54,
+                       "duration_minutes":  27.5,
+                       "end_weather":  {
+                                           "description":  "Overcast clouds ☁️",
+                                           "humidity":  58,
+                                           "temperature":  28.19
+                                       },
+                       "eta":  "2025-10-13T11:44:51",
+                       "maps_url":  "https://www.google.com/maps/dir/13.035900,77.589000/13.061250,77.593260/13.070800,77.610420/13.067870,77.631180/13.060500,77.641600/data=!4m2!4m1!3e0",
+                       "name":  "Route 2",
+                       "routeType":  "fastest",
+                       "start_weather":  {
+                                             "description":  "Broken clouds ☁️",
+                                             "humidity":  58,
+                                             "temperature":  28.16
+                                         },
+                       "trafficIncluded":  true,
+                       "traffic_breakdown":  [
+                                                 {
+                                                     "delay_minutes":  1.0,
+                                                     "label":  "Near K Narayanapura Main Road",
+                                                     "segment_distance_km":  0.7,
+                                                     "severity":  "high"
+                                                 }
+                                             ],
+                       "traffic_delay_minutes":  2.3,
+                       "traffic_note":  null,
+                       "via_points":  [
+                                          "Airport Road",
+                                          "Jakkur Main Road",
+                                          "80 Feet Double Road"
+                                      ],
+                       "via_summary":  "via Airport Road, Jakkur Main Road, 80 Feet Double Road"
+                   },
+                   {
+                       "amenities":  {
+                                         "hotels":  14,
+                                         "petrol_pumps":  4
+                                     },
+                       "distance_km":  11.05,
+                       "duration_minutes":  29.9,
+                       "end_weather":  {
+                                           "description":  "Overcast clouds ☁️",
+                                           "humidity":  58,
+                                           "temperature":  28.19
+                                       },
+                       "eta":  "2025-10-13T11:47:16",
+                       "maps_url":  "https://www.google.com/maps/dir/13.035900,77.589000/13.043770,77.605850/13.028440,77.632080/13.043730,77.642580/13.060500,77.641600/data=!4m2!4m1!3e0",
+                       "name":  "Route 3",
+                       "routeType":  "fastest",
+                       "start_weather":  {
+                                             "description":  "Broken clouds ☁️",
+                                             "humidity":  58,
+                                             "temperature":  28.16
+                                         },
+                       "trafficIncluded":  true,
+                       "traffic_breakdown":  [
+                                                 {
+                                                     "delay_minutes":  0.1,
+                                                     "label":  "Near K Narayanapura Main Road",
+                                                     "segment_distance_km":  0.7,
+                                                     "severity":  "high"
+                                                 }
+                                             ],
+                       "traffic_delay_minutes":  0.4,
+                       "traffic_note":  null,
+                       "via_points":  [
+                                          "Outer Ring Road",
+                                          "Hennur Bagalur Road",
+                                          "Hennuru Bagalur Road"
+                                      ],
+                       "via_summary":  "via Outer Ring Road, Hennur Bagalur Road, Hennuru Bagalur Road"
+                   },
+                   {
+                       "amenities":  {
+                                         "hotels":  18,
+                                         "petrol_pumps":  6
+                                     },
+                       "distance_km":  10.75,
+                       "duration_minutes":  32.3,
+                       "end_weather":  {
+                                           "description":  "Overcast clouds ☁️",
+                                           "humidity":  58,
+                                           "temperature":  28.19
+                                       },
+                       "eta":  "2025-10-13T11:49:42",
+                       "maps_url":  "https://www.google.com/maps/dir/13.035900,77.589000/13.055340,77.599140/13.059320,77.610440/13.069640,77.623680/13.060500,77.641600/data=!4m2!4m1!3e0",
+                       "name":  "Route 5",
+                       "routeType":  "fastest",
+                       "start_weather":  {
+                                             "description":  "Broken clouds ☁️",
+                                             "humidity":  58,
+                                             "temperature":  28.16
+                                         },
+                       "trafficIncluded":  true,
+                       "traffic_breakdown":  [
+
+                                             ],
+                       "traffic_delay_minutes":  0.0,
+                       "traffic_note":  "Minimum to no traffic",
+                       "via_points":  [
+                                          "Airport Road",
+                                          "Dasarahalli Main Road",
+                                          "Nada Prabhu Kempegowada Main Road"
+                                      ],
+                       "via_summary":  "via Airport Road, Dasarahalli Main Road, Nada Prabhu Kempegowada Main Road"
+                   },
+                   {
+                       "amenities":  {
+                                         "hotels":  20,
+                                         "petrol_pumps":  7
+                                     },
+                       "distance_km":  15.22,
+                       "duration_minutes":  33.0,
+                       "end_weather":  {
+                                           "description":  "Overcast clouds ☁️",
+                                           "humidity":  58,
+                                           "temperature":  28.19
+                                       },
+                       "eta":  "2025-10-13T11:50:23",
+                       "maps_url":  "https://www.google.com/maps/dir/13.035900,77.589000/13.090780,77.596620/13.081880,77.607650/13.070770,77.621390/13.060500,77.641600/data=!4m2!4m1!3e0",
+                       "name":  "Route 4",
+                       "routeType":  "fastest",
+                       "start_weather":  {
+                                             "description":  "Broken clouds ☁️",
+                                             "humidity":  58,
+                                             "temperature":  28.16
+                                         },
+                       "trafficIncluded":  true,
+                       "traffic_breakdown":  [
+                                                 {
+                                                     "delay_minutes":  0.2,
+                                                     "label":  "Near K Narayanapura Main Road",
+                                                     "segment_distance_km":  0.7,
+                                                     "severity":  "high"
+                                                 }
+                                             ],
+                       "traffic_delay_minutes":  0.5,
+                       "traffic_note":  null,
+                       "via_points":  [
+                                          "Airport Road",
+                                          "Jakkuru Main Road",
+                                          "Sampigehalli Road"
+                                      ],
+                       "via_summary":  "via Airport Road, Jakkuru Main Road, Sampigehalli Road"
+                   }
+               ],
+    "synthetic_amenities":  true
+}
+
+TRAFFIC PREDICTION MODEL OUTPUT RANDOM FOREST
+
+(.venv) PS C:\Users\Atharva\IdeaProjects\route-backend> Invoke-RestMethod -Uri "http://127.0.0.1:5000/predict_traffic" -Method POST -ContentType "application/json" -Body '{
+>>   "route_name": "Hebbal -> Silk Board",
+>>   "departure_time": "2025-10-11T18:00:00"
+>> }' | ConvertTo-Json -Depth 5
+{
+    "departure_time":  "2025-10-11T18:00:00",
+    "humidity_percent":  63,
+    "predicted_delay_minutes":  9.7,
+    "predicted_travel_time":  39.7,
+    "predicted_travel_time":  39.7,
+    "route_name":  "Hebbal -\u003e Silk Board",
+    "temperature_c":  27.1,
+
+TRAFFIC PREDICTION MODEL OUTPUT XGBoost model
+
+(.venv) PS C:\Users\Atharva\IdeaProjects\route-backend> Invoke-RestMethod -Uri "http://127.0.0.1:5000/predict_traffic" -Method POST -ContentType "application/json" -Body '{
+>>   "route_name": "Hebbal -> Silk Board",
+>>   "departure_time": "2025-10-11T18:00:00"
+>> }' | ConvertTo-Json -Depth 5
+{
+    "departure_time":  "2025-10-11T18:00:00",
+    "humidity_percent":  57,
+    "predicted_delay_minutes":  13.5,
+    "predicted_travel_time":  41.5,
+    "route_name":  "Hebbal -\u003e Silk Board",
+    "temperature_c":  29.3,
+    "traffic_level":  "high",
+    "weather":  "light rain"
+}
+(.venv) PS C:\Users\Atharva\IdeaProjects\route-backend>

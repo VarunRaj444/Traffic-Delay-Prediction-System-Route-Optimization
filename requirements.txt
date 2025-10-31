@@ -1,0 +1,16 @@
+# Web framework
+Flask==3.0.3
+Flask-Cors==4.0.1
+
+# Data and Machine Learning
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.2
+xgboost==2.1.1
+joblib==1.4.2
+
+# Utilities
+requests==2.32.3
+
+# (Optional, only if using Jupyter locally)
+ipykernel==6.29.4
