@@ -716,8 +716,6 @@ import numpy as np
 from datetime import datetime
 import random
 
-app = Flask(__name__)
-
 # 🔹 Load Model and Preprocessing Objects
 MODEL_PATH = "C:/Users/Atharva/IdeaProjects/route-backend/xgboost_traffic_model.pkl"
 SCALER_PATH = "C:/Users/Atharva/IdeaProjects/route-backend/xgboost_scaler.pkl"
